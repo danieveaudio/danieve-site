@@ -7,6 +7,9 @@
 <meta name="description" content="Business strategy that fits your brain. 90-minute Borrow My Brain sessions with a written Game Plan after. Toronto, or anywhere online.">
 <link rel="canonical" href="https://danieve.com/">
 <meta name="theme-color" content="#FAF7F2">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://danieve.com/">
 <meta property="og:title" content="Dani Eve | Business strategy that fits your brain">
@@ -22,7 +25,8 @@
 
 <!-- ============================================================
      CONFIG: edit values here. The price, the email and every
-     link on the page read from this block, and so does the
+     link on the page read from this block (a review link left
+     empty stays hidden until you paste one in), and so does the
      structured data in the page head. The price is in CA$.
      The same values are also typed into the page below, so the
      page still works if this script cannot run: if you change
@@ -36,6 +40,8 @@ var CONFIG = {
     BOOK_BORROW_MY_BRAIN: "https://book.stripe.com/aFadRbbsOdcD4547L8fAc02",
     INSTAGRAM: "https://www.instagram.com/danieve",
     WORK_IN_THE_WILD: "https://github.com/danieveaudio/Work-in-the-Wild",
+    REVIEW_KATE: "",
+    REVIEW_SHERRY: "",
     AUDIO: "https://www.youtube.com/@DaniEveintheWild",
     GITHUB: "https://github.com/danieveaudio"
   }
@@ -83,8 +89,8 @@ a:focus-visible{outline:3px solid #222222;outline-offset:4px}
 .foot a{overflow-wrap:anywhere}
 
 /* ---------- Phone and tablet: the phone design, scaled to the screen ---------- */
-.first,.foot{--u:min(1.3px,calc(100vw/390))}
-@supports (width:1cqw){.first,.foot{--u:min(1.3px,calc(100cqw/390))}}
+.first,.foot,.sec{--u:min(1.3px,calc(100vw/390))}
+@supports (width:1cqw){.first,.foot,.sec{--u:min(1.3px,calc(100cqw/390))}}
 .first{width:calc(390*var(--u));margin:0 auto;padding:calc(16*var(--u)) calc(24*var(--u)) calc(44*var(--u));display:flex;flex-direction:column;gap:calc(13*var(--u))}
 .main,.copy{display:contents}
 .brand{order:-2;display:flex;flex-direction:column}
@@ -122,10 +128,74 @@ h1{font-family:'Poppins','Century Gothic',sans-serif;font-weight:800;font-size:c
 .foot{width:calc(390*var(--u));margin:0 auto;padding:calc(26*var(--u)) calc(24*var(--u)) calc(40*var(--u));gap:calc(10*var(--u)) calc(24*var(--u));font-size:calc(17*var(--u));line-height:calc(26*var(--u))}
 .foot ul{gap:calc(6*var(--u)) calc(22*var(--u))}
 
+/* ---------- Sections 2 to 5 ---------- */
+h2,h3,blockquote{margin:0}
+.sec .in{margin:0 auto;display:flex;flex-direction:column}
+.big{font-family:'Poppins','Century Gothic',sans-serif;font-weight:800;letter-spacing:-.035em;white-space:nowrap}
+.head{display:flex;flex-direction:column}
+.num{flex-shrink:0;color:#FFFFFF;font-family:'Poppins','Century Gothic',sans-serif;font-weight:800;text-align:center}
+.page b,.res b,.facts h3{font-family:'Poppins','Century Gothic',sans-serif;font-weight:700;letter-spacing:-.015em}
+.mintbox,.rev{background:#1FE7B7}
+.page,.rev>figure{background:#FAF7F2;color:#222222;display:flex;flex-direction:column}
+.page div{display:flex;align-items:center}
+.res{color:#FFFFFF;display:flex;flex-direction:column}
+.res.one{background:#E93EFB}.res.two{background:#7B66FF}.res.three{background:#703BB0}
+.rev figcaption{display:flex}
+.why{background:#703BB0;color:#FFFFFF}
+.why .label{color:#FFFFFF}
+.why .picwrap{position:relative;flex-shrink:0}
+.why .picwrap::before{content:"";position:absolute;background:#1FE7B7}
+.why img.pic{position:relative;display:block;object-fit:cover;object-position:50% 30%}
+.band .in{position:relative}
+.bandface{display:block;height:auto;transform:rotate(6deg)}
+.band{background:#222222}
+.band h2{font-family:'Poppins','Century Gothic',sans-serif;font-weight:800;letter-spacing:-.04em;color:#E93EFB}
+.get .in{width:calc(390*var(--u));padding:calc(44*var(--u)) calc(24*var(--u)) calc(52*var(--u));gap:calc(20*var(--u))}
+.txt{display:contents}
+.head{gap:calc(6*var(--u))}
+.sec .label{font-size:calc(13*var(--u));line-height:calc(18*var(--u))}
+.big{font-size:calc(36*var(--u));line-height:calc(40*var(--u))}
+.get .stroke{width:calc(214*var(--u));margin-top:calc(-4*var(--u));margin-left:calc(78*var(--u))}
+.lede2{font-size:calc(21*var(--u));line-height:calc(28*var(--u))}
+.mintbox{order:1;padding:calc(16*var(--u))}
+.page{padding:calc(22*var(--u)) calc(18*var(--u));gap:calc(18*var(--u))}
+.page div{gap:calc(14*var(--u))}
+.num{width:calc(48*var(--u));height:calc(48*var(--u));font-size:calc(24*var(--u));line-height:calc(48*var(--u))}
+.page b{font-size:calc(19*var(--u));line-height:calc(24*var(--u))}
+.plus{order:2;font-size:calc(19*var(--u));line-height:calc(27*var(--u))}
+.proof .in{width:calc(390*var(--u));padding:calc(4*var(--u)) calc(24*var(--u)) calc(56*var(--u));gap:calc(20*var(--u))}
+.prooftop{display:flex;align-items:flex-end;justify-content:space-between;gap:calc(6*var(--u))}
+.face{width:calc(50*var(--u));margin-bottom:calc(48*var(--u));transform:rotate(6deg)}
+.boxes,.results,.reviews{display:flex;flex-direction:column;gap:calc(12*var(--u))}
+.res{padding:calc(20*var(--u));gap:calc(14*var(--u))}
+.res b{font-size:calc(24*var(--u));line-height:calc(29*var(--u));letter-spacing:-.02em}
+.res span{font-size:calc(19*var(--u));line-height:calc(24*var(--u))}
+.rev{padding:calc(12*var(--u))}
+.rev>figure{padding:calc(18*var(--u)) calc(20*var(--u));gap:calc(16*var(--u))}
+.rev blockquote{font-size:calc(20*var(--u));line-height:calc(27*var(--u))}
+.rev figcaption{flex-direction:column;align-items:flex-start;gap:calc(8*var(--u))}
+.rev a{font-size:calc(18*var(--u));line-height:calc(25*var(--u))}
+.why .in{width:calc(390*var(--u));padding:calc(48*var(--u)) calc(24*var(--u)) calc(52*var(--u));gap:calc(22*var(--u))}
+.whytop{display:flex;flex-direction:column;gap:calc(22*var(--u))}
+.why .stroke{width:calc(214*var(--u));margin-top:calc(-2*var(--u));margin-left:calc(-2*var(--u))}
+.why .picwrap{width:calc(272*var(--u));height:calc(322*var(--u))}
+.why .picwrap::before{left:calc(22*var(--u));top:calc(22*var(--u));width:calc(250*var(--u));height:calc(300*var(--u))}
+.why img.pic{width:calc(250*var(--u));height:calc(300*var(--u))}
+.facts{display:flex;flex-direction:column;gap:calc(22*var(--u))}
+.facts div{display:flex;flex-direction:column;gap:calc(4*var(--u))}
+.facts h3{font-size:calc(21*var(--u));line-height:calc(27*var(--u))}
+.facts p{font-size:calc(19*var(--u));line-height:calc(27*var(--u))}
+.band .in{width:calc(390*var(--u));padding:calc(52*var(--u)) calc(24*var(--u)) calc(44*var(--u));gap:calc(6*var(--u))}
+.bandface{align-self:flex-end;width:calc(84*var(--u));margin-right:calc(10*var(--u))}
+.band h2{font-size:calc(46*var(--u));line-height:calc(50*var(--u))}
+.band br{display:none}
+.book .in{width:calc(390*var(--u));padding:calc(32*var(--u)) calc(24*var(--u)) calc(14*var(--u));gap:calc(12*var(--u))}
+.book p{font-size:calc(20*var(--u));line-height:calc(27*var(--u))}
+
 /* ---------- Desktop: the desktop design, scaled to the screen ---------- */
 @media (min-width:1100px){
-.first,.foot{--u:min(1.1px,calc(100vw/1440))}
-@supports (width:1cqw){.first,.foot{--u:min(1.1px,calc(100cqw/1440))}}
+.first,.foot,.sec{--u:min(1.1px,calc(100vw/1440))}
+@supports (width:1cqw){.first,.foot,.sec{--u:min(1.1px,calc(100cqw/1440))}}
 .first{width:calc(1440*var(--u));padding:calc(26*var(--u)) calc(96*var(--u)) calc(64*var(--u));gap:calc(16*var(--u))}
 .brand{order:0;gap:calc(2*var(--u))}
 .brand a{font-size:calc(74*var(--u));line-height:calc(76*var(--u))}
@@ -164,6 +234,50 @@ h1{font-size:calc(68*var(--u));line-height:calc(74*var(--u))}
 .steps h2+p{margin-top:calc(4*var(--u))}
 .foot{width:calc(1440*var(--u));padding:calc(34*var(--u)) calc(96*var(--u)) calc(56*var(--u));font-size:calc(19*var(--u));line-height:calc(28*var(--u))}
 .foot ul{gap:calc(8*var(--u)) calc(36*var(--u))}
+.get .in{width:calc(1440*var(--u));padding:calc(120*var(--u)) calc(96*var(--u));flex-direction:row;align-items:center;justify-content:space-between;gap:calc(64*var(--u))}
+.txt{display:flex;flex-direction:column;gap:calc(26*var(--u));width:calc(610*var(--u))}
+.head{gap:calc(10*var(--u))}
+.sec .label{font-size:calc(17*var(--u));line-height:calc(24*var(--u))}
+.big{font-size:calc(68*var(--u));line-height:calc(74*var(--u))}
+.get .stroke{width:calc(400*var(--u));margin-top:calc(-6*var(--u));margin-left:calc(150*var(--u))}
+.lede2{font-size:calc(31*var(--u));line-height:calc(40*var(--u));text-wrap:balance}
+.mintbox{order:0;flex-shrink:0;width:calc(580*var(--u));height:calc(540*var(--u));padding:calc(40*var(--u))}
+.page{height:100%;padding:calc(40*var(--u)) calc(36*var(--u));gap:0;justify-content:space-between}
+.page div{gap:calc(22*var(--u))}
+.num{width:calc(72*var(--u));height:calc(72*var(--u));font-size:calc(34*var(--u));line-height:calc(72*var(--u))}
+.page b{font-size:calc(27*var(--u));line-height:calc(33*var(--u))}
+.plus{order:0;font-size:calc(25*var(--u));line-height:calc(34*var(--u))}
+.proof .in{width:calc(1440*var(--u));padding:calc(74*var(--u)) calc(96*var(--u));gap:calc(36*var(--u))}
+.prooftop{gap:calc(40*var(--u))}
+.face{width:calc(150*var(--u));margin-bottom:0;margin-right:calc(60*var(--u))}
+.boxes{gap:calc(24*var(--u))}
+.results{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:calc(24*var(--u))}
+.reviews{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:calc(24*var(--u))}
+.res{min-height:calc(210*var(--u));padding:calc(28*var(--u));gap:calc(20*var(--u));justify-content:space-between}
+.res b{font-size:calc(32*var(--u));line-height:calc(38*var(--u))}
+.res span{font-size:calc(24*var(--u));line-height:calc(30*var(--u))}
+.rev{padding:calc(16*var(--u));display:flex}
+.rev>figure{flex:1;min-height:calc(268*var(--u));padding:calc(22*var(--u)) calc(28*var(--u));gap:calc(20*var(--u));justify-content:space-between}
+.rev blockquote{font-size:calc(27*var(--u));line-height:calc(36*var(--u))}
+.rev figcaption{flex-direction:row;align-items:baseline;justify-content:space-between;gap:calc(24*var(--u))}
+.rev a{font-size:calc(20*var(--u));line-height:calc(28*var(--u))}
+.why .in{width:calc(1440*var(--u));padding:calc(66*var(--u)) calc(96*var(--u)) calc(70*var(--u));gap:calc(52*var(--u))}
+.whytop{flex-direction:row;align-items:center;justify-content:space-between;gap:calc(64*var(--u))}
+.whytop .txt{width:calc(700*var(--u))}
+.why .stroke{width:calc(400*var(--u));margin-top:calc(-6*var(--u));margin-left:calc(-4*var(--u))}
+.why .picwrap{width:calc(400*var(--u));height:calc(490*var(--u))}
+.why .picwrap::before{left:calc(30*var(--u));top:calc(30*var(--u));width:calc(370*var(--u));height:calc(460*var(--u))}
+.why img.pic{width:calc(370*var(--u));height:calc(460*var(--u))}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:calc(48*var(--u))}
+.facts div{gap:calc(8*var(--u))}
+.facts h3{font-size:calc(26*var(--u));line-height:calc(33*var(--u))}
+.facts p{font-size:calc(22*var(--u));line-height:calc(30*var(--u))}
+.band .in{width:calc(1440*var(--u));padding:calc(84*var(--u)) calc(96*var(--u)) calc(88*var(--u));gap:0}
+.bandface{position:absolute;right:calc(110*var(--u));bottom:calc(76*var(--u));width:calc(170*var(--u));margin-right:0}
+.band h2{font-size:calc(98*var(--u));line-height:calc(104*var(--u));white-space:nowrap}
+.band br{display:inline}
+.book .in{width:calc(1440*var(--u));padding:calc(56*var(--u)) calc(96*var(--u)) calc(44*var(--u));gap:calc(22*var(--u))}
+.book p{font-size:calc(27*var(--u));line-height:calc(36*var(--u))}
 }
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 </style>
@@ -171,7 +285,8 @@ h1{font-size:calc(68*var(--u));line-height:calc(74*var(--u))}
 <body>
 <div class="shell">
 
-<main class="first" id="top">
+<main>
+<div class="first" id="top">
 
   <div class="brand">
     <a href="/">Dani Eve</a>
@@ -238,6 +353,111 @@ h1{font-size:calc(68*var(--u));line-height:calc(74*var(--u))}
     </div>
   </section>
 
+</div>
+
+<section class="sec get" id="get">
+  <div class="in">
+    <div class="txt">
+      <div class="head">
+        <p class="label">What you get</p>
+        <h2 class="big">Something you<br>can actually use.</h2>
+        <img class="stroke" src="images/ink-stroke-blue.png" width="677" height="66" alt="" loading="lazy" decoding="async">
+      </div>
+      <p class="lede2">Not a 50-page deck. Not a <span style="white-space:nowrap">to-do</span> list that makes you want to cry.</p>
+      <p class="plus">Plus my templates, your Google profile wording, a review-ask script, a simple funnel and one written reply within 7 days.</p>
+    </div>
+    <div class="mintbox">
+      <div class="page">
+        <p class="label">Your written 90-day Game Plan</p>
+        <div><span class="num" style="background:#E93EFB">1</span><b>Your three priorities for the next 90 days</b></div>
+        <div><span class="num" style="background:#7B66FF">2</span><b>A rhythm that fits your actual life</b></div>
+        <div><span class="num" style="background:#703BB0">3</span><b>Your first move</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec proof" id="proof">
+  <div class="in">
+    <div class="prooftop">
+      <div class="head">
+        <p class="label">Proof</p>
+        <h2 class="big">What people<br>walked out with</h2>
+      </div>
+      <img class="face" src="images/ink-face.png" width="504" height="625" alt="A happy face drawn by Dani in ink" loading="lazy" decoding="async">
+    </div>
+    <div class="boxes">
+      <div class="results">
+        <div class="res one"><b>An email system for her online shop</b><span>Ellice Yang Art</span></div>
+        <div class="res two"><b>Corporate pricing and a quote template</b></div>
+        <div class="res three"><b>A trade program for interior designers</b></div>
+      </div>
+      <div class="reviews">
+        <div class="rev"><figure>
+          <blockquote>&ldquo;I came with ideas; she came with all the questions I hadn&rsquo;t thought to ask. Warm, insightful, and so good at making you think bigger while getting practical.&rdquo;</blockquote>
+          <figcaption><span class="label">Kate, on Google</span><a data-link="REVIEW_KATE" rel="noopener" aria-label="Read Kate's full review on Google" hidden>Read the full review</a></figcaption>
+        </figure></div>
+        <div class="rev"><figure>
+          <blockquote>&ldquo;Absolutely recommend working with Dani, she took my vague hopes and dreams and worked with me to distill them into a clear, simple and achievable action plan.&rdquo;</blockquote>
+          <figcaption><span class="label">Sherry, on Google</span><a data-link="REVIEW_SHERRY" rel="noopener" aria-label="Read Sherry's full review on Google" hidden>Read the full review</a></figcaption>
+        </figure></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec why" id="why">
+  <div class="in">
+    <div class="whytop">
+      <div class="txt">
+        <div class="head">
+          <p class="label">Why me</p>
+          <h2 class="big">I'm my own<br>first draft.</h2>
+          <img class="stroke" src="images/ink-stroke-mint.png" width="677" height="66" alt="" loading="lazy" decoding="async">
+        </div>
+        <p class="lede2">Nothing I hand a client is something I haven't already run on myself, and I want this easier for both of us.</p>
+      </div>
+      <div class="picwrap">
+        <img class="pic" src="images/dani-icecream.webp" width="960" height="1195" alt="Dani on a bench against a mint wall, eyes closed, enjoying an ice cream cone" loading="lazy" decoding="async">
+      </div>
+    </div>
+    <div class="facts">
+      <div><h3>17+ years of corporate strategy</h3><p>Target Canada, Mercedes-Benz, ATB Financial, Tangerine.</p></div>
+      <div><h3>Trauma of Money Method&trade; Certified Practitioner</h3><p>If something feels impossible when you think about it (raising your prices, putting yourself out there, sending the invoice), there's usually a reason, and I can work with both the strategy and the stuff underneath it.</p></div>
+      <div><h3>An ADHD brain</h3><p>I'm building the same thing you are, from the inside, with the same hours.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec band">
+  <div class="in">
+    <h2>Let's build a life <br>that fits you, not one <br>you fit inside of.</h2>
+    <img class="bandface" src="images/ink-face-white.png" width="504" height="625" alt="A happy face drawn by Dani in ink" loading="lazy" decoding="async">
+  </div>
+</section>
+
+<section class="sec book" id="book2">
+  <div class="in">
+    <div class="cta">
+      <a class="btn" data-link="BOOK_BORROW_MY_BRAIN" href="https://book.stripe.com/aFadRbbsOdcD4547L8fAc02">Borrow My Brain</a>
+      <div class="pricerow">
+        <span class="price" data-price="BORROW_MY_BRAIN_PRICE">CA$750</span>
+        <span class="arrows left" aria-hidden="true">
+          <img src="images/ink-arrow-left.png" width="255" height="133" alt="" loading="lazy">
+          <img src="images/ink-arrow-left.png" width="255" height="133" alt="" loading="lazy">
+          <img src="images/ink-arrow-left.png" width="255" height="133" alt="" loading="lazy">
+        </span>
+        <span class="arrows up" aria-hidden="true">
+          <img src="images/ink-arrow-up.png" width="133" height="255" alt="" loading="lazy">
+          <img src="images/ink-arrow-up.png" width="133" height="255" alt="" loading="lazy">
+          <img src="images/ink-arrow-up.png" width="133" height="255" alt="" loading="lazy">
+        </span>
+      </div>
+    </div>
+    <p>Pay, pick a time, fill in a short form, and we meet.</p>
+  </div>
+</section>
+
 </main>
 
 <footer class="foot">
@@ -258,7 +478,8 @@ h1{font-size:calc(68*var(--u));line-height:calc(74*var(--u))}
     el.textContent = fmt(CONFIG[el.getAttribute("data-price")]);
   });
   document.querySelectorAll("[data-link]").forEach(function (el) {
-    el.href = CONFIG.LINKS[el.getAttribute("data-link")];
+    var to = (CONFIG.LINKS[el.getAttribute("data-link")] || "").trim();
+    if (to) { el.href = to; el.hidden = false; } else { el.hidden = true; }
   });
   document.querySelectorAll("[data-mailto]").forEach(function (el) {
     el.href = "mailto:" + CONFIG.EMAIL;
