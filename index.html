@@ -162,7 +162,14 @@ h2,h3,blockquote{margin:0}
 .page div{gap:calc(14*var(--u))}
 .num{width:calc(48*var(--u));height:calc(48*var(--u));font-size:calc(24*var(--u));line-height:calc(48*var(--u))}
 .page b{font-size:calc(19*var(--u));line-height:calc(24*var(--u))}
-.plus{order:2;font-size:calc(19*var(--u));line-height:calc(27*var(--u))}
+.plus{order:2;display:flex;flex-direction:column;gap:calc(12*var(--u));font-size:calc(19*var(--u));line-height:calc(26*var(--u))}
+.plus ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:calc(9*var(--u))}
+.plus li{position:relative;padding-left:1.25em}
+.plus li::before{content:"";position:absolute;left:0;top:.42em;width:.52em;height:.52em;background:#00BBDC}
+.plus b{font-family:'Poppins','Century Gothic',sans-serif;font-weight:700;letter-spacing:-.015em}
+.plus .saves{margin-top:calc(6*var(--u))}
+.plus .saves span{white-space:nowrap}
+.plus .hrs{background:#E93EFB;color:#FFFFFF;padding:.05em .35em}
 .proof .in{width:calc(390*var(--u));padding:calc(4*var(--u)) calc(24*var(--u)) calc(56*var(--u));gap:calc(20*var(--u))}
 .prooftop{display:flex;align-items:flex-end;justify-content:space-between;gap:calc(6*var(--u))}
 .face{width:calc(50*var(--u));margin-bottom:calc(48*var(--u));transform:rotate(6deg)}
@@ -246,7 +253,9 @@ h1{font-size:calc(68*var(--u));line-height:calc(74*var(--u))}
 .page div{gap:calc(22*var(--u))}
 .num{width:calc(72*var(--u));height:calc(72*var(--u));font-size:calc(34*var(--u));line-height:calc(72*var(--u))}
 .page b{font-size:calc(27*var(--u));line-height:calc(33*var(--u))}
-.plus{order:0;font-size:calc(25*var(--u));line-height:calc(34*var(--u))}
+.plus{order:0;gap:calc(14*var(--u));font-size:calc(23*var(--u));line-height:calc(31*var(--u))}
+.plus ul{gap:calc(8*var(--u))}
+.plus .saves{margin-top:calc(8*var(--u))}
 .proof .in{width:calc(1440*var(--u));padding:calc(74*var(--u)) calc(96*var(--u));gap:calc(36*var(--u))}
 .prooftop{gap:calc(40*var(--u))}
 .face{width:calc(150*var(--u));margin-bottom:0;margin-right:calc(60*var(--u))}
@@ -364,7 +373,17 @@ h1{font-size:calc(68*var(--u));line-height:calc(74*var(--u))}
         <img class="stroke" src="images/ink-stroke-blue.png" width="677" height="66" alt="" loading="lazy" decoding="async">
       </div>
       <p class="lede2">Not a 50-page deck. Not a <span style="white-space:nowrap">to-do</span> list that makes you want to cry.</p>
-      <p class="plus">Plus my templates, your Google profile wording, a review-ask script, a simple funnel and one written reply within 7 days.</p>
+      <div class="plus">
+        <p class="label">Plus</p>
+        <ul>
+          <li><b>Templates</b> that have worked for multiple other clients, and that I use myself</li>
+          <li><b>Your Google profile wording</b></li>
+          <li><b>A review-ask script</b></li>
+          <li><b>A simple funnel</b></li>
+          <li><b>One written reply</b> within 7 days</li>
+        </ul>
+        <p class="saves">By my estimate, that saves you <span>about <b class="hrs">21 hours</b>.</span></p>
+      </div>
     </div>
     <div class="mintbox">
       <div class="page">
