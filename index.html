@@ -172,8 +172,8 @@ h2,h3,blockquote{margin:0}
 .plus .saves span{white-space:nowrap}
 .plus .hrs{background:#E93EFB;color:#FFFFFF;padding:.05em .35em}
 .proof .in{width:calc(390*var(--u));padding:calc(4*var(--u)) calc(24*var(--u)) calc(56*var(--u));gap:calc(20*var(--u))}
-.prooftop{display:flex;align-items:flex-end;justify-content:space-between;gap:calc(6*var(--u))}
-.face{width:calc(44*var(--u));height:auto;margin-bottom:calc(44*var(--u));transform:rotate(4deg)}
+.prooftop{position:relative;display:flex;align-items:flex-end;justify-content:space-between;gap:calc(6*var(--u))}
+.face{position:absolute;z-index:2;right:calc(-8*var(--u));bottom:calc(-30*var(--u));width:calc(52*var(--u));height:auto;transform:rotate(12deg);transform-origin:40% 100%}
 .boxes,.results,.reviews{display:flex;flex-direction:column;gap:calc(12*var(--u))}
 .res{padding:calc(20*var(--u));gap:calc(14*var(--u))}
 .res b{font-size:calc(24*var(--u));line-height:calc(29*var(--u));letter-spacing:-.02em}
@@ -259,7 +259,7 @@ h1{font-size:calc(68*var(--u));line-height:calc(74*var(--u))}
 .plus .saves{margin-top:calc(8*var(--u))}
 .proof .in{width:calc(1440*var(--u));padding:calc(74*var(--u)) calc(96*var(--u));gap:calc(36*var(--u))}
 .prooftop{gap:calc(40*var(--u))}
-.face{width:calc(124*var(--u));margin-bottom:0;margin-right:calc(72*var(--u))}
+.face{right:calc(-46*var(--u));bottom:calc(-52*var(--u));width:calc(150*var(--u))}
 .boxes{gap:calc(24*var(--u))}
 .results{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:calc(24*var(--u))}
 .reviews{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:calc(24*var(--u))}
@@ -451,7 +451,7 @@ h1{font-size:calc(68*var(--u));line-height:calc(74*var(--u))}
 
 <section class="sec band">
   <div class="in">
-    <h2>Let's build a life <br>that fits you, not one <br>you fit inside of.</h2>
+    <h2>Let's build a business <br>that fits you, not one <br>you fit inside of.</h2>
     <img class="bandface" src="images/ink-bolt-dark.png" width="386" height="600" alt="A lightning bolt drawn by Dani in ink" loading="lazy" decoding="async">
   </div>
 </section>
